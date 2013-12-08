@@ -3,8 +3,8 @@ The following is a utility function to perform this task:
 
     function bin2Array(bin) {
         'use strict';
-        var i, ary = [];
-        for (i = 0; i < bin.length; i++) {
+        var i, size = bin.length, ary = [];
+        for (i = 0; i < size; i++) {
             ary.push(bin.charCodeAt(i) & 0xFF);
         }
         return ary;
