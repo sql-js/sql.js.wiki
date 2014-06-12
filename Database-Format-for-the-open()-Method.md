@@ -1,6 +1,9 @@
-To open an existing database you must supply the `SQL.open()` method with an array of integers where each integer represents a byte of the database file.
-The following is a utility function to perform this task:
+## Introduction
+To open an existing database you must supply the `new SQL.Database()` method with an array of integers where each integer represents a byte of the database file.
 
+## Conversion from binary string to byte array
+If you have a binary string representing your database, you can convert it to an array of bytes:
+```javascript
     function bin2Array(bin) {
         'use strict';
         var i, size = bin.length, ary = [];
@@ -9,5 +12,4 @@ The following is a utility function to perform this task:
         }
         return ary;
     }
-
-When fetching a database file via XMLHttpRequest you must use `overrideMimeType()` before `send()` to set the mime type to `'text/plain; charset=x-user-defined'`.
+```
