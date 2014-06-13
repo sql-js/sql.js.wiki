@@ -27,3 +27,6 @@ function toBinArray (str) {
 }
 var db = new SQL.Database(toBinArray(localStorage.getItem("mydata")));
 ```
+
+## Example
+See: http://kripken.github.io/sql.js/examples/persistent.html
