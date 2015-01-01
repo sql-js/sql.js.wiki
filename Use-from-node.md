@@ -8,7 +8,7 @@ var fs = require('fs');
 var path = require('path');
 
 //Actual path I'm using to get to sql.js in my project. 
-var SQL = require('../js/sql-api.js');
+var SQL = require('sql.js');
 
 var filebuffer = fs.readFileSync(path.resolve('test.sqlite'));
 
