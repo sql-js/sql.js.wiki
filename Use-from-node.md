@@ -16,5 +16,7 @@ var filebuffer = fs.readFileSync(path.resolve('test.sqlite'));
 var db = new SQL.Database(filebuffer);
 
 //[{"columns":["id","content"],"values":[["0","hello"],["1","world"]]}]
-console.log(JSON.stringify(db.exec("SELECT * FROM test WHERE ID <= 10")));
+console.dir(db.exec("SELECT * FROM test WHERE ID <= 10"));
 ```
+### Note
+If your application doesn't need to be usable from a browser or portable, then you might be interested in using [node-sqlite3](https://github.com/mapbox/node-sqlite3) instead of sql.js. This module includes a native compiled version of sqlite, which is faster than the one compiled to javascript which is included in sql.js.
