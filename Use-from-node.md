@@ -1,4 +1,4 @@
-# How to use sql-api.js from nodejs
+# How to use `sql.js` API from nodejs
 This example code shows how to open an sqlite3 file on the filesystem, and load it in sql.js
 ```javascript
 //Node filesystem module - You know that.
