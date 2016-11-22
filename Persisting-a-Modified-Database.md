@@ -30,3 +30,9 @@ var db = new SQL.Database(toBinArray(localStorage.getItem("mydata")));
 
 ## Example
 See: http://kripken.github.io/sql.js/examples/persistent.html
+```
+### NOTE  
+Here is an article showing a bit of code serving as a wrapper / adapter to the above code. The author states his code  simplifies persistence of data.
+See: http://cstruter.com/blog/398  
+[- svranch](https://github.com/svranch)
+
