@@ -1,4 +1,4 @@
-Suppose you have a database a database stored in the variable `db`, containing a table images with the following contents:
+Suppose you have a database stored in the variable `db`, containing a table images with the following contents:
 
 | id (INTEGER) | image (BLOB)    |
 |--------------|-----------------|
